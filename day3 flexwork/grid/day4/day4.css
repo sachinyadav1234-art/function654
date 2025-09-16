@@ -1,0 +1,22 @@
+#container-box{
+    display:"flex";
+    flex-direction:row;
+    height:120px;
+    width:240px;
+}
+.box{
+    width:80px;
+    border:2px solid gray;
+    gap:4px;
+}
+#head{
+    background-color: black;
+    color: white;
+    text-align: centre;
+}
+#footer{
+    background-color: black;
+    color: white;
+    font-size: small;
+    
+}
